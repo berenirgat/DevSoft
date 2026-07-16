@@ -1,0 +1,42 @@
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+
+# .NET / C# Build
+[Bb]in/
+[Oo]bj/
+[Pp]ublish/
+**/bin/
+**/obj/
+**/publish/
+
+# Archives & ZIP files
+*.zip
+frontend/dist.zip
+backend/test_package.zip
+
+# OS Files
+desktop.ini
+.DS_Store
+Thumbs.db
+
+# User-specific / IDE files
+.vscode/
+.idea/
+*.user
+*.suo
+*.sln
+*.userosscache
+*.sln.docstates
+
+# Secrets / API Configurations (as requested by user)
+backend/appsettings.json
+backend/appsettings.Production.json
+
+# Local Environment Variables
+.env*.local
+.env.development.local
+.env.production.local
+.env.test.local

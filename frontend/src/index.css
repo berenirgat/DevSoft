@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cyan-50: #f2f8ec;
+  --color-cyan-100: #e2f0d6;
+  --color-cyan-200: #c6e2b0;
+  --color-cyan-300: #a1ce81;
+  --color-cyan-400: #7fb557;
+  --color-cyan-500: #548c2f;
+  --color-cyan-600: #427023;
+  --color-cyan-700: #33551d;
+  --color-cyan-800: #2b451c;
+  --color-cyan-900: #253b1b;
+  --color-cyan-950: #11200b;
+}
+
+/* Optional global styles for smooth transitions and nice scrollbars */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-neutral-950 text-neutral-200 antialiased;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Custom styles for animations & premium glassmorphism */
+.glass {
+  background: rgba(17, 17, 24, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-card {
+  background: rgba(23, 23, 33, 0.6);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-card:hover {
+  border-color: rgba(84, 140, 47, 0.4);
+  box-shadow: 0 10px 40px 0 rgba(84, 140, 47, 0.15);
+  transform: translateY(-4px);
+}
+
+/* Custom Chrome scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0a0c;
+}
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3f3f46;
+}
